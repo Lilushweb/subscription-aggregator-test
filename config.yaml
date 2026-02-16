@@ -1,0 +1,10 @@
+# Конфигурация сервиса подписок (опционально, переопределяет .env)
+server:
+  port: "8080"
+
+database:
+  host: "localhost"
+  port: "5433"
+  user: "postgres"
+  password: "postgres"
+  name: "subscriptions"
